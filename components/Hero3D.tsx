@@ -15,7 +15,7 @@ const ORGANIZER_LOGOS = [
   { src: '/organizers/saeindia.png', alt: 'SAEINDIA' },
   { src: '/saeindia-northern-logo.png', alt: 'SAEINDIA Northern Section' },
   { src: '/organizers/iit-roorkee.png', alt: 'IIT Roorkee', square: true },
-  { src: '/organizers/tttms.png', alt: 'TTTMS', square: true },
+  { src: '/organizers/tttms-transparent.png', alt: 'TTTMS', bare: true },
 ];
 
 function RotatingModel() {
@@ -205,9 +205,9 @@ export default function Hero3D() {
           {/* Organizer logos */}
           <div className="hero-enter mx-auto mb-6 sm:mb-8 flex max-w-3xl flex-wrap items-center justify-center gap-2 sm:gap-3">
             {ORGANIZER_LOGOS.map((o) => (
-              <span key={o.alt} className={`flex h-12 sm:h-16 items-center rounded-xl bg-white shadow-lg shadow-black/20 ${o.square ? 'px-1' : 'px-2.5 sm:px-3'}`}>
+              <span key={o.alt} className={`flex h-12 sm:h-16 items-center ${o.bare ? 'px-1' : `rounded-xl bg-white shadow-lg shadow-black/20 ${o.square ? 'px-1' : 'px-2.5 sm:px-3'}`}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={o.src} alt={o.alt} className={`${o.square ? 'h-11 sm:h-[3.75rem]' : 'h-7 sm:h-10'} w-auto object-contain`} />
+                <img src={o.src} alt={o.alt} className={`${o.bare ? 'h-10 sm:h-14 brightness-0 invert drop-shadow-[0_2px_6px_rgba(0,0,0,0.4)]' : o.square ? 'h-11 sm:h-[3.75rem]' : 'h-7 sm:h-10'} w-auto object-contain`} />
               </span>
             ))}
           </div>
