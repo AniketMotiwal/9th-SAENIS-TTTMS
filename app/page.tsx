@@ -71,8 +71,8 @@ export default function Home() {
           id="oc-members"
           title="Organizing Committee"
           subtitle="The team from industry and academia driving TTTMS’26"
-          imageSrc="/sareindia/organizing-committee-tttms26.webp?v=6"
-          fullSrc="/sareindia/organizing-committee-tttms26-full.jpg?v=6"
+          imageSrc="/sareindia/organizing-committee-tttms26.webp?v=7"
+          fullSrc="/sareindia/organizing-committee-tttms26-full.jpg?v=7"
           width={2400}
           height={2400}
         />
