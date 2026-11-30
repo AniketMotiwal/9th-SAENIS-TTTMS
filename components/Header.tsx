@@ -4,7 +4,6 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
 import Image from 'next/image';
-import SaeIndiaLogo from '@/components/SaeIndiaLogo';
 import { NAV_LINKS, SECTION_IDS, SCROLL_SPY_OFFSET, SectionId } from '@/lib/sections';
 
 const REGISTRATION_URL =
@@ -100,9 +99,16 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Right — SAEINDIA + hamburger below xl */}
+        {/* Right — TTTMS + hamburger below xl */}
         <div className="ml-auto flex shrink-0 items-center justify-end gap-2 sm:gap-3 xl:ml-0">
-          <SaeIndiaLogo className="animate-anti-gravity-delayed" />
+          <Image
+            src="/organizers/tttms-transparent.png"
+            alt="TTTMS – Think Tank for Thermal Management Systems"
+            width={572}
+            height={417}
+            className="hidden h-11 w-auto shrink-0 select-none object-contain min-[380px]:block sm:h-14 xl:h-[3.75rem] 2xl:h-20 animate-anti-gravity-delayed"
+            priority
+          />
           <a
             href={REGISTRATION_URL}
             target="_blank"
