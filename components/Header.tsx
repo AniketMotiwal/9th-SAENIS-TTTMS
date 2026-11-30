@@ -84,8 +84,8 @@ export default function Header() {
                 }`}
                 aria-current={activeSection === link.id ? 'page' : undefined}
               >
-                <span className="2xl:hidden">{link.short}</span>
-                <span className="hidden 2xl:inline">{link.name}</span>
+                <span className="min-[1700px]:hidden">{link.short}</span>
+                <span className="hidden min-[1700px]:inline">{link.name}</span>
               </Link>
             ))}
             <a
@@ -106,7 +106,7 @@ export default function Header() {
             alt="TTTMS – Think Tank for Thermal Management Systems"
             width={572}
             height={417}
-            className="hidden h-11 w-auto shrink-0 select-none object-contain min-[380px]:block sm:h-14 xl:h-[3.75rem] 2xl:h-20 animate-anti-gravity-delayed"
+            className="hidden h-14 w-auto shrink-0 select-none object-contain min-[380px]:block sm:h-[4.25rem] xl:h-[4.75rem] 2xl:h-[5.5rem] animate-anti-gravity-delayed"
             priority
           />
           <a
