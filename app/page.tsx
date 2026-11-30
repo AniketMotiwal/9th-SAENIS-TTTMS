@@ -60,10 +60,10 @@ export default function Home() {
           id="mentors"
           title="Mentors"
           subtitle="Distinguished industry leaders guiding the 9th SAENIS TTTMS International Conference 2026"
-          imageSrc="/sareindia/mentors-9th-tttms26.webp?v=7"
-          fullSrc="/sareindia/mentors-9th-tttms26-full.jpg?v=7"
+          imageSrc="/sareindia/mentors-9th-tttms26.webp?v=8"
+          fullSrc="/sareindia/mentors-9th-tttms26-full.jpg?v=8"
           width={2400}
-          height={1860}
+          height={1934}
         />
 
         {/* Organizing Committee — TTTMS’26 */}
